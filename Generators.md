@@ -2,14 +2,17 @@
 
 Set of lazy generators.
 
+## range
+Returns generator with range of elements.
+
 ```php
-range(int $from, int $to, int $step = 1): \Generator;
-
-produce(callable $producer, mixed $initial = null): \Generator;
-
-merge(\Iterator ...$generators): \Generator;
-
-stream(resource $fh, int $buffer = STREAM_BUFFER_SIZE): \Generator;
-
-lines(resource $fh): \Generator;
+$generator = range($from, $to, $step);
 ```
+
+### Params:
+* **int** *$start* First value of the sequence.
+* **int** *$end* The sequence is ended upon reaching end value.
+* **int** *$step* If a step value is given, it will be used as the increment between elements in the sequence. Step should be given as a positive number. If not specified, step will default to 1.
+
+### Return:
+* **\Generator** Created generator.
