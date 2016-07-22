@@ -1,4 +1,4 @@
-## range
+## range(int $from, int $to, int $step)
 Creates generator with range of elements.
 
 ### Example:
@@ -15,7 +15,7 @@ $generator = range($from, $to, $step);
 * **Generator** Created generator.
 
 
-## produce
+## produce(callable $producer, mixed $initial = null)
 Returns generator that calls $producer as long as it returns non-null value. It can be used as infinity generator. As argument `$producer` receives result of previous `$producer` call. If `$producer` called first time it receives `$initial` as argument.
 
 ### Example:
@@ -35,7 +35,7 @@ $generator = produce($producer, 1);
 * **Generator** Created generator.
 
 
-## merge
+## merge(Iterator[] ...$iterators)
 Merges multiple iterators into one generator.
 
 ### Example:
