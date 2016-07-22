@@ -14,6 +14,7 @@ $generator = range($from, $to, $step);
 ### Return:
 * **Generator** Created generator.
 
+
 ## produce
 Returns generator that calls $producer as long as it returns non-null value. It can be used as infinity generator. As argument `$producer` receives result of previous `$producer` call. If `$producer` called first time it receives `$initial` as argument.
 
@@ -29,6 +30,21 @@ $generator = produce($producer, 1);
 ### Params:
 * **callable** *$producer* Function that used to produce items.
 * **mixed** *$initial* Optional value that will be used as the argument when producing first item.
+
+### Return:
+* **Generator** Created generator.
+
+
+## merge
+Merges multiple iterators into one generator.
+
+### Example:
+```php
+$generator = merge($iterator1, $iterator2);
+```
+
+### Params:
+* **Iterator[]** *...$iterators* List of iterators that will be merged into single generator.
 
 ### Return:
 * **Generator** Created generator.
