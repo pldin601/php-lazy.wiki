@@ -1,6 +1,3 @@
-# Namespace
-`RG\Lazy\Generators`
-
 ## range(int $from, int $to, int $step)
 Creates generator with range of elements.
 
