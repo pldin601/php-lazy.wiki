@@ -1,4 +1,4 @@
-### Namespace
+# Namespace
 `RG\Lazy\Generators`
 
 ## range(int $from, int $to, int $step)
