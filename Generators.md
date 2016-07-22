@@ -48,3 +48,23 @@ $generator = merge($iterator1, $iterator2);
 
 ### Return:
 * **Generator** Created generator.
+
+## stream(resource $fh, int $buffer = STREAM_BUFFER_SIZE)
+Returns generator that reads raw data from stream.
+
+### Example:
+```php
+$fh = fopen('http://example.com/infinity-stream.flv', 'r');
+
+$generator = stream($fh);
+consume($consumer, $generator);
+
+fclose($fh);
+```
+
+### Params:
+* **resource** *$fh* File handle to read data from.
+* **int** *$buffer* Buffer size which will be used when reading data.
+
+### Return:
+* **Generator** Created generator.
