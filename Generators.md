@@ -1,7 +1,3 @@
-# php-lazy Generators
-
-Set of lazy generators.
-
 ## range
 Creates generator with range of elements.
 
