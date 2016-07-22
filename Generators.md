@@ -19,7 +19,7 @@ $generator = range($from, $to, $step);
 * **Generator** Created generator.
 
 ## produce
-Returns generator that calls $producer as long as it returns non-null value. It can be used as infinity generator. As argument $producer receives result of previous $producer call. If $producer called first time it receives $initial as argument.
+Returns generator that calls $producer as long as it returns non-null value. It can be used as infinity generator. As argument `$producer` receives result of previous `$producer` call. If `$producer` called first time it receives `$initial` as argument.
 
 ### Example:
 ```php
