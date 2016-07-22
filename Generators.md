@@ -50,7 +50,7 @@ $generator = merge($iterator1, $iterator2);
 * **Generator** Created generator.
 
 ## stream(resource $fh, int $buffer = STREAM_BUFFER_SIZE)
-Returns generator that reads raw data from stream.
+Creates generator that reads raw data from stream.
 
 ### Example:
 ```php
@@ -65,6 +65,28 @@ fclose($fh);
 ### Params:
 * **resource** *$fh* File handle to read data from.
 * **int** *$buffer* Buffer size which will be used when reading data.
+
+### Return:
+* **Generator** Created generator.
+
+
+## lines(resource $fh)
+Creates generator that reads stream line by line.
+
+```php
+$fh = fopen('sometext.txt');
+
+$generator = lines($fh);
+
+foreach ($generator as $line) {
+    echo $line . PHP_EOL;
+}
+
+fclose($fh);
+```
+
+### Params:
+* **resource** *$fh* File handle to read data from.
 
 ### Return:
 * **Generator** Created generator.
