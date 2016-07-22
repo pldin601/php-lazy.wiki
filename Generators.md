@@ -3,8 +3,9 @@
 Set of lazy generators.
 
 ## range
-Returns generator with range of elements.
+Creates generator with range of elements.
 
+### Example:
 ```php
 $generator = range($from, $to, $step);
 ```
@@ -15,4 +16,23 @@ $generator = range($from, $to, $step);
 * **int** *$step* If a step value is given, it will be used as the increment between elements in the sequence. Step should be given as a positive number. If not specified, step will default to 1.
 
 ### Return:
-* **Generator**
+* **Generator** Created generator.
+
+## produce
+Returns generator that calls $producer as long as it returns non-null value. It can be used as infinity generator. As argument $producer receives result of previous $producer call. If $producer called first time it receives $initial as argument.
+
+### Example:
+```php
+$producer = function ($param) {
+    return $param + $param;
+};
+
+$generator = produce($producer, 1);
+```
+
+### Params:
+* **callable** *$producer* Function that used to produce items.
+* **mixed** *$initial* Optional value that will be used as the argument when producing first item.
+
+### Return:
+* **Generator** Created generator.
