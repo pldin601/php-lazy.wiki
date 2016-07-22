@@ -2,6 +2,6 @@
 
 A set of functions to work with iterators and generators like with lazy arrays.
 
-* [Generators](generators)
+* [Generators](Generators)
 * Operators
 * Reducers
